@@ -100,7 +100,8 @@ var SUBJECTS = {
   indgeo:     { icon: "🌏", name: "Indian Geography", src: "NCERT Geography" },
   mental:     { icon: "🧠", name: "Mental Ability" },
   english:    { icon: "📘", name: "General English" },
- artculture: { icon: "🎨", name: "Indian Art & Culture" }
+  artculture: { icon: "🎨", name: "Indian Art & Culture" },
+  economy:    { icon: "💰", name: "Indian Economy" }
 };
 var DAYS = [
   { day: 1, tests: [
@@ -234,7 +235,7 @@ var DAYS = [
     { s: "mental",   topics: ["Seating Arrangement – Linear Arrangement", "Simple Puzzles"], url: "https://share.gemini.google/CSLM0GUSUJ2p" },
     { s: "english",  topics: ["Tenses – Types and Usage", "Subject–Verb Agreement"], url: "https://share.gemini.google/hkId5kLd9GGm" },
     { s: "ca",       topics: ["July 2026 Monthly Compilation – Day 2/2"], url: "https://share.gemini.google/XoOBDPwmJe1x" }
-    ]},
+  ]},
   { day: 19, tests: [
     { s: "indhistory", topics: ["Kushana Dynasty – Kanishka and Important Rulers", "Satavahana Dynasty – Gautamiputra Satakarni and Administration", "Contributions of Kushanas and Satavahanas to Art, Trade and Culture"], url: "https://share.gemini.google/B3XVx0JO6gVK" },
     { s: "science",  topics: ["Biology: Human Respiratory System – Organs and Functions", "Mechanism of Breathing and Exchange of Gases"], url: "https://share.gemini.google/bNRqb0q5qfK9" },
@@ -242,7 +243,7 @@ var DAYS = [
     { s: "mental",   topics: ["Mathematical Operations", "Missing Numbers in Figures and Series"], url: "https://share.gemini.google/KBgwKU0eanUC" },
     { s: "english",  topics: ["Active and Passive Voice – Introduction and Rules", "Direct and Indirect Speech – Introduction"], url: "https://share.gemini.google/MlJU7nmi02Xg" },
     { s: "ca",       topics: ["August 2026 Monthly Compilation – Day 1/2"], url: "https://share.gemini.google/Spe5kxvcvC3D" }
-   ]},
+  ]},
   { day: 20, tests: [
     { s: "indhistory", topics: ["Gupta Empire – Foundation and Important Rulers", "Chandragupta I, Samudragupta and Chandragupta II", "Samudragupta’s Military Campaigns – Allahabad Pillar Inscription"], url: "https://share.gemini.google/WeenqKkx6C3T" },
     { s: "science",  topics: ["Biology: Human Circulatory System – Structure and Functions", "Blood – Components and Functions", "Human Heart – Structure and Working"], url: "https://share.gemini.google/LUl0Hod67TY8" },
@@ -259,9 +260,20 @@ var DAYS = [
     { s: "mental",   topics: ["Number Series – Missing Number and Pattern-Based Questions", "Alphabet Series – Basic Patterns and Practice"], url: "https://share.gemini.google/nrbVnPkXP9BE" },
     { s: "english",  topics: ["Transformation of Sentences – Rules and Types", "Affirmative, Negative and Interrogative Sentence Transformation"], url: "https://share.gemini.google/QF94bZS6YVNZ" },
     { s: "ca",       topics: ["September 2026 Monthly Compilation – Day 1/2"], url: "https://share.gemini.google/F8pOI0MlZojO" }
+  ]},
+  { day: 22, tests: [
+    { s: "indhistory", topics: ["Early Medieval India – Major Regional Kingdoms", "Arab Conquest of Sindh – Muhammad bin Qasim", "Turkish Invasions – Mahmud of Ghazni and Muhammad Ghori"], url: "https://share.gemini.google/8zvC0HZrd2Nc" },
+    { s: "artculture", topics: ["Indian Temple Architecture – Nagara, Dravida and Vesara Styles", "Important Features and Differences between the Three Styles", "Famous Temples and Their Architectural Styles"], url: "https://share.gemini.google/627v1nIYFH6D" },
+    { s: "indgeo",   topics: ["Himalayan River System – Indus, Ganga and Brahmaputra", "Important Tributaries of Himalayan Rivers", "Major River Basins and Their Significance"], url: "https://share.gemini.google/34b9MPd0aDIl" },
+    { s: "science",  topics: ["Biology: Human Nervous System – Structure and Functions", "Central Nervous System and Peripheral Nervous System", "Brain and Spinal Cord – Important Functions"], url: "https://share.gemini.google/xzkoSPSsqzCr" },
+    { s: "mental",   topics: ["Non-Verbal Reasoning – Figure Series", "Figure Classification and Odd Figure Out"], url: "https://share.gemini.google/dChnM7WVUNhj" },
+    { s: "english",  topics: ["Modal Verbs – Types and Usage", "Rules for Can, Could, May, Might, Must, Should and Ought to"], url: "https://share.gemini.google/syLEh8s36tOS" },
+    { s: "economy",  topics: ["Introduction to Indian Economy", "Primary, Secondary and Tertiary Sectors", "GDP, GNP, NNP and National Income – Basic Concepts"], url: "https://share.gemini.google/bUFAiST1lyoY" },
+    { s: "ca",       topics: ["September 2026 Monthly Compilation – Day 2/2"], url: "https://share.gemini.google/Cb8EJ2D8IMKI" }
   ]}
 ];
-var COLORS = { kannada:"#e11d48", history:"#b45309", computer:"#0ea5e9", polity:"#7c3aed", ca:"#16a34a", geography:"#0d9488", indhistory:"#c2410c", science:"#2563eb", indgeo:"#059669", mental:"#db2777", english:"#4f46e5" };
+
+var COLORS = { kannada:"#e11d48", history:"#b45309", computer:"#0ea5e9", polity:"#7c3aed", ca:"#16a34a", geography:"#0d9488", indhistory:"#c2410c", science:"#2563eb", indgeo:"#059669", mental:"#db2777", english:"#4f46e5", artculture:"#d97706", economy:"#0891b2" };
 
 var byDay = {};
 DAYS.forEach(function (d) { byDay[d.day] = d; });
